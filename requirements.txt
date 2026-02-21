@@ -1,0 +1,5 @@
+torch
+qwen-tts
+soundfile
+pydub
+SpeechRecognition
